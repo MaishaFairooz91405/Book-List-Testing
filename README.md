@@ -27,7 +27,7 @@ To run this test project locally, follow these steps :
 1. <b>First Step - </b> Clone the repository :
    
    ```bash
-    git clone https://github.com/Aftahiislam007/BookListTesting.git
+    git clone https://github.com/MaishaFairooz91405/Book-List-Testing.git
     ```
 
 2. <b>Second Step (if needed) - </b> Using `npm` to Instantly Initialize a Project 
